@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="play.png">
+<SubTexture name="play idle0000" x="0" y="0" width="71" height="35" frameX="10" frameY="-2" frameWidth="75" frameHeight="40" />
+<SubTexture name="play press0000" x="0" y="35" width="71" height="35" frameX="10" frameY="-2" frameWidth="75" frameHeight="40" />
+</TextureAtlas>

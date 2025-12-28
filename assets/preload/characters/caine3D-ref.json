@@ -1,0 +1,79 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				12,
+				120
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				30,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				30,
+				-50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				90,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-22,
+				80
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/kayne/3d/mr-nipples",
+	"position": [
+		-570,
+		220
+	],
+	"healthicon": "caine",
+	"flip_x": false,
+	"flip_y": true,
+	"healthbar_colors": [
+		255,
+		0,
+		116
+	],
+	"camera_position": [
+		170,
+		180
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}

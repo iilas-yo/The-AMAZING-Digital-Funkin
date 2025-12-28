@@ -1,0 +1,84 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "firstDeath",
+			"loop": false,
+			"name": "death"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				54,
+				55
+			],
+			"fps": 24,
+			"anim": "deathLoop",
+			"loop": false,
+			"name": "death"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52
+			],
+			"fps": 24,
+			"anim": "deathConfirm",
+			"loop": false,
+			"name": "death"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/die/death",
+	"position": [
+		30,
+		110
+	],
+	"healthicon": "pomni",
+	"flip_x": true,
+	"flip_y": false,
+	"healthbar_colors": [
+		0,
+		79,
+		250
+	],
+	"camera_position": [
+		0,
+		40
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="logo.png">
+<SubTexture name="anim0000" x="0" y="0" width="540" height="415" frameX="0" frameY="0" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0001" x="0" y="0" width="540" height="415" frameX="0" frameY="0" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0002" x="0" y="0" width="540" height="415" frameX="0" frameY="0" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0003" x="0" y="0" width="540" height="415" frameX="0" frameY="0" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0004" x="540" y="0" width="305" height="52" frameX="-159" frameY="-363" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0005" x="845" y="0" width="540" height="161" frameX="0" frameY="-254" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0006" x="0" y="415" width="540" height="240" frameX="0" frameY="-175" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0007" x="540" y="415" width="540" height="295" frameX="0" frameY="-120" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0008" x="1080" y="415" width="540" height="272" frameX="0" frameY="-82" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0009" x="0" y="710" width="540" height="236" frameX="0" frameY="-57" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0010" x="540" y="710" width="516" height="217" frameX="-24" frameY="-46" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0011" x="1056" y="710" width="462" height="204" frameX="-53" frameY="-43" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0012" x="0" y="946" width="417" height="197" frameX="-74" frameY="-44" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0013" x="417" y="946" width="383" height="193" frameX="-90" frameY="-46" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0014" x="800" y="946" width="358" height="191" frameX="-102" frameY="-48" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0015" x="0" y="1143" width="340" height="188" frameX="-111" frameY="-50" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0016" x="340" y="1143" width="326" height="188" frameX="-117" frameY="-50" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0017" x="666" y="1143" width="316" height="187" frameX="-122" frameY="-50" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0018" x="0" y="1331" width="309" height="187" frameX="-125" frameY="-50" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0019" x="309" y="1331" width="303" height="186" frameX="-128" frameY="-50" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0020" x="612" y="1331" width="299" height="187" frameX="-130" frameY="-49" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0021" x="0" y="1518" width="296" height="186" frameX="-131" frameY="-49" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0022" x="296" y="1518" width="296" height="187" frameX="-131" frameY="-48" frameWidth="500" frameHeight="375" />
+<SubTexture name="anim0023" x="592" y="1518" width="295" height="186" frameX="-131" frameY="-49" frameWidth="500" frameHeight="375" />
+<SubTexture name="idle0000" x="592" y="1518" width="295" height="186" frameX="-131" frameY="-49" frameWidth="500" frameHeight="375" />
+</TextureAtlas>
